@@ -1,0 +1,9 @@
+# Jupyter notebook privremeni fajlovi
+.ipynb_checkpoints/
+
+# Python cache fajlovi
+__pycache__/
+*.pyc
+
+# Submission fajlovi (ako ne želiš svaki put da ih commit-uješ)
+submission/*.csv
